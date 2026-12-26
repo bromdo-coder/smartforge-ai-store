@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartForge Private EU Proxy Manager Pro — SmartForge AI Store</title>
+  <meta name="description" content="Приватный европейский HTTPS-прокси (Германия) в 1 клик для Windows 10/11. Private EU HTTPS proxy manager (Germany) in 1 click.">
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0b1220; color: #e5e7eb; line-height: 1.6; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 48px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; gap: 12px; }
+    a.back { color: #93c5fd; text-decoration: none; font-size: 14px; }
+    .lang-btn { background: #1e293b; color: #f8fafc; border: 1px solid #334155; border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+    .card { background: #111827; border: 1px solid #1f2937; border-radius: 14px; padding: 24px; }
+    h1 { margin: 0 0 8px; font-size: 26px; color: #f9fafb; }
+    .price { font-size: 24px; font-weight: 700; color: #60a5fa; margin: 8px 0 16px; }
+    ul { padding-left: 20px; margin: 14px 0 22px; }
+    li { margin-bottom: 8px; }
+    .btn { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px; cursor: pointer; }
+    .note { margin-top: 20px; font-size: 13px; color: #9ca3af; border-top: 1px solid #1f2937; padding-top: 14px; }
+    body.en .ru { display: none; }
+    body:not(.en) .en { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" href="index.html">
+        <span class="ru">← Назад на витрину SmartForge AI Store</span>
+        <span class="en">← Back to SmartForge AI Store</span>
+      </a>
+      <button class="lang-btn" type="button" onclick="toggleLang()">
+        <span class="ru">Switch to English</span>
+        <span class="en">Переключить на русский</span>
+      </button>
+    </div>
+    <div class="card">
+      <h1>SmartForge Private EU Proxy Manager Pro</h1>
+      <div class="price">€19.90</div>
+      <p class="ru">Автономная программа для Windows 10/11: подключение приватного европейского HTTPS-прокси (Германия) в 1 клик без сложной ручной настройки системы.</p>
+      <p class="en">Standalone Windows 10/11 utility for connecting a private European HTTPS proxy (Germany) in 1 click without manual system configuration.</p>
+      <ul class="ru">
+        <li>Быстрое включение и отключение европейского HTTPS-прокси (Германия) в один клик.</li>
+        <li>Компактный автономный EXE-файл для Windows 10/11 с инструкцией README внутри архива.</li>
+        <li>Удобен для повседневной работы и проверки сайтов с европейским IP-адресом.</li>
+        <li>Разовая покупка без подписки (PVN 21% включён в цену), поставка «как есть» (As-Is).</li>
+      </ul>
+      <ul class="en">
+        <li>Fast one-click toggle for a private European HTTPS proxy (Germany).</li>
+        <li>Compact standalone EXE for Windows 10/11 with a README guide inside the archive.</li>
+        <li>Handy for everyday work and checking websites via a European IP address.</li>
+        <li>One-time purchase with no subscription (21% VAT included), provided as-is.</li>
+      </ul>
+      <a class="btn" onclick="goPay('9B6eVdbUD75GeHb8df7Re07')">
+        <span class="ru">Купить (€19.90)</span>
+        <span class="en">Buy Now (€19.90)</span>
+      </a>
+      <div class="note">
+        <span class="ru">После оплаты скачается ZIP-архив. При первом запуске Windows SmartScreen нажмите «Подробнее» → «Выполнить в любом случае». Поддержка 24/7: @sf_2026_testing_bot.</span>
+        <span class="en">Your ZIP archive downloads automatically after checkout. On first launch in Windows SmartScreen, click "More info" → "Run anyway". 24/7 support: @sf_2026_testing_bot.</span>
+      </div>
+    </div>
+  </div>
+  <script>
+    function toggleLang() { document.body.classList.toggle("en"); }
+    function goPay(id) {
+      var url = "https://" + "buy." + "stripe" + ".com/" + id;
+      window.open(url, "_blank");
+    }
+  </script>
+</body>
+</html>
