@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto-JumpCut Pro v1.1 — SmartForge AI Store</title>
+  <meta name="description" content="Офлайн-утилита для Windows 10/11: автоматически находит и вырезает длинные паузы и тишину из видео в быстром режиме без перекодирования (~в 4 раза быстрее) или в точном режиме. Offline Windows 10/11 utility that detects and removes long pauses from videos in fast copy mode (~4x faster) or frame-accurate mode.">
+  <style>
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: #0b1220; color: #e5e7eb; line-height: 1.6; }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 28px 20px 48px; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; gap: 12px; }
+    a.back { color: #93c5fd; text-decoration: none; font-size: 14px; }
+    .lang-btn { background: #1e293b; color: #f8fafc; border: 1px solid #334155; border-radius: 8px; padding: 7px 12px; cursor: pointer; }
+    .card { background: #111827; border: 1px solid #1f2937; border-radius: 14px; padding: 24px; }
+    h1 { margin: 0 0 8px; font-size: 26px; color: #f9fafb; }
+    .price { font-size: 24px; font-weight: 700; color: #60a5fa; margin: 8px 0 16px; }
+    .btn { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; font-weight: 600; padding: 12px 22px; border-radius: 10px; cursor: pointer; }
+    .note { margin-top: 20px; font-size: 13px; color: #9ca3af; border-top: 1px solid #1f2937; padding-top: 14px; }
+    body.en .ru { display: none; }
+    body:not(.en) .en { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <a class="back" href="index.html"><span class="ru">← Назад на витрину SmartForge AI Store</span><span class="en">← Back to SmartForge AI Store</span></a>
+      <button class="lang-btn" type="button" onclick="toggleLang()"><span class="ru">Switch to English</span><span class="en">Переключить на русский</span></button>
+    </div>
+    <div class="card">
+      <h1>Auto-JumpCut Pro v1.1</h1>
+      <div class="price">€14.90</div>
+      <p class="ru">Офлайн-утилита для Windows 10/11: автоматически находит и вырезает длинные паузы и тишину из видео в быстром режиме без перекодирования (~в 4 раза быстрее) или в точном режиме.</p>
+      <p class="en">Offline Windows 10/11 utility that detects and removes long pauses from videos in fast copy mode (~4x faster) or frame-accurate mode.</p>
+      <a class="btn" onclick="goPay('price_1UqjleE63QZFjx4yxfnr71He')"><span class="ru">Купить (€14.90)</span><span class="en">Buy Now (€14.90)</span></a>
+      <div class="note"><span class="ru">После оплаты скачается ZIP-архив. При первом запуске Windows SmartScreen нажмите «Подробнее» → «Выполнить в любом случае». Поставка «как есть» (As-Is). Поддержка 24/7: @sf_2026_testing_bot.</span><span class="en">Your ZIP archive downloads automatically after checkout. On first launch in Windows SmartScreen, click "More info" → "Run anyway". Provided as-is. 24/7 support: @sf_2026_testing_bot.</span></div>
+    </div>
+  </div>
+  <script>
+    function toggleLang() { document.body.classList.toggle('en'); }
+    function goPay(id) { var u = 'https://' + 'buy.' + 'stripe' + '.com/' + id; window.open(u, '_blank'); }
+  </script>
+</body>
+</html>
